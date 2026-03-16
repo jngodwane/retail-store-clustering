@@ -1,0 +1,121 @@
+store_id,region,store_type,avg_monthly_sales,avg_basket_size,monthly_customer_count,premium_product_mix,promo_response_rate,stockout_rate,cluster,pc1,pc2,cluster_name,allocation_recommendation
+S001,Eastern Cape,Urban,199267.52,8.91,24466,0.533,0.208,0.045,3,2.956605235952444,-0.3546066744056516,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S002,Limpopo,Urban,162209.71,7.68,21768,0.424,0.234,0.077,3,1.7093443616361348,-0.586180414457868,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S003,KwaZulu-Natal,Urban,180260.04,9.95,21206,0.59,0.251,0.043,3,2.277046236498947,-0.6703969898801063,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S004,Limpopo,Suburban,141794.83,9.73,20441,0.343,0.324,0.069,1,0.22497387526269466,-0.034057935981681664,Balanced Family Stores,Balanced assortment with family packs and core categories
+S005,Limpopo,Township,124757.71,8.68,24437,0.223,0.433,0.065,0,-0.3368655171359486,1.4221515770544946,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S006,Gauteng,Suburban,162944.08,9.62,18790,0.309,0.303,0.047,1,0.7143302021996047,-0.21989680944732026,Balanced Family Stores,Balanced assortment with family packs and core categories
+S007,KwaZulu-Natal,Rural,95366.81,12.29,14382,0.162,0.291,0.082,2,-2.1042618127246855,-0.9670297249322001,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S008,KwaZulu-Natal,Urban,190300.71,9.01,23545,0.67,0.249,0.083,3,2.530989288545664,-0.5473624884352284,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S009,KwaZulu-Natal,Township,157172.03,11.28,24896,0.218,0.374,0.085,0,-0.6451364806878945,1.2222642277075804,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S010,Limpopo,Suburban,151748.82,9.29,26786,0.188,0.334,0.038,1,0.6763695758850949,1.2894653953216644,Balanced Family Stores,Balanced assortment with family packs and core categories
+S011,Eastern Cape,Urban,170561.36,9.59,22192,0.325,0.184,0.074,3,1.2282847507314174,-0.6305778299299006,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S012,KwaZulu-Natal,Urban,165392.67,8.72,22136,0.354,0.327,0.073,1,0.872814285192275,0.2822262288481607,Balanced Family Stores,Balanced assortment with family packs and core categories
+S013,Limpopo,Township,103547.43,10.72,23683,0.223,0.372,0.088,0,-1.2635617455151935,0.7850886512870466,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S014,Gauteng,Urban,190099.75,9.37,18399,0.377,0.196,0.047,3,1.8330124328575208,-1.0361712647450652,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S015,Eastern Cape,Rural,116481.81,12.07,9226,0.157,0.466,0.141,2,-3.7040050541934737,-0.46118624219937643,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S016,Gauteng,Rural,67209.45,10.82,14787,0.092,0.382,0.133,2,-3.413527567681193,-0.3803874577290149,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S017,Eastern Cape,Suburban,144242.18,9.13,12896,0.239,0.287,0.045,1,0.12134301901993733,-1.1088791744803657,Balanced Family Stores,Balanced assortment with family packs and core categories
+S018,Limpopo,Rural,114486.17,9.5,11031,0.125,0.432,0.067,2,-1.8378874169122188,-0.3047347197931447,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S019,Western Cape,Rural,107447.46,11.51,9840,0.138,0.37,0.092,2,-2.576916271735609,-0.9757363925683387,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S020,Eastern Cape,Urban,181396.04,8.11,22340,0.446,0.299,0.035,3,2.246664332394958,0.07663722570576337,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S021,Gauteng,Rural,121995.5,8.77,11666,0.144,0.374,0.091,2,-1.5128211543241126,-0.6810476993627819,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S022,Limpopo,Suburban,156461.92,8.66,19526,0.351,0.318,0.056,1,0.8938296886332726,-0.1466269624823337,Balanced Family Stores,Balanced assortment with family packs and core categories
+S023,Eastern Cape,Rural,103494.0,11.93,13788,0.145,0.319,0.093,2,-2.276283799033644,-0.8119447884443907,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S024,Western Cape,Rural,101209.4,12.35,11954,0.125,0.424,0.092,2,-3.056311706830365,-0.2932725329061747,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S025,Western Cape,Township,149847.75,10.26,25238,0.235,0.47,0.106,0,-1.1049159608783425,1.8296773746548491,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S026,KwaZulu-Natal,Urban,206109.58,8.52,24045,0.378,0.236,0.057,3,2.279841719065832,0.06563985754774422,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S027,KwaZulu-Natal,Urban,181939.92,9.1,19545,0.546,0.17,0.036,3,2.743305361228773,-1.384316394510883,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S028,Gauteng,Township,160846.0,11.45,28184,0.211,0.419,0.072,0,-0.5005586424773845,2.050012924552041,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S029,Eastern Cape,Rural,91137.07,10.55,14145,0.114,0.319,0.1,2,-2.2430011778794947,-0.7931806659384866,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S030,Eastern Cape,Rural,96193.97,10.71,10191,0.13,0.372,0.095,2,-2.5603401633709213,-0.9645455926445435,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S031,KwaZulu-Natal,Urban,170579.23,8.73,17655,0.301,0.184,0.056,3,1.3725213285316307,-1.1970850981268022,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S032,Eastern Cape,Suburban,165285.43,10.82,23144,0.29,0.299,0.05,1,0.5717060814152793,0.4131456776309789,Balanced Family Stores,Balanced assortment with family packs and core categories
+S033,Eastern Cape,Township,139666.76,10.15,27129,0.139,0.451,0.121,0,-1.564630773509379,2.058725519745002,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S034,Western Cape,Urban,177824.8,8.9,24070,0.372,0.231,0.06,3,1.7726804757597863,-0.0773662279561785,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S035,KwaZulu-Natal,Urban,181953.52,7.73,22073,0.435,0.293,0.079,3,1.7119984238716979,-0.06596175228563597,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S036,Limpopo,Township,178757.28,9.58,29053,0.189,0.551,0.074,0,-0.40598797570990597,3.185274117267564,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S037,KwaZulu-Natal,Rural,77404.17,10.66,7327,0.099,0.322,0.115,2,-3.119061841591375,-1.7763703438961354,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S038,Limpopo,Township,146151.61,12.75,29326,0.151,0.366,0.1,0,-1.3512521502385915,1.848746557018105,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S039,Western Cape,Suburban,137556.04,11.21,23948,0.272,0.214,0.097,1,-0.18823563214621358,-0.24045659073478917,Balanced Family Stores,Balanced assortment with family packs and core categories
+S040,Gauteng,Suburban,158052.82,10.56,17013,0.264,0.3,0.071,1,-0.19421122275727007,-0.4572122469442924,Balanced Family Stores,Balanced assortment with family packs and core categories
+S041,Eastern Cape,Township,131898.82,11.25,22263,0.173,0.427,0.1,0,-1.7222144005254234,1.1739880440793387,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S042,Western Cape,Rural,100674.22,9.93,8624,0.171,0.377,0.088,2,-2.1556421284402534,-1.2003673945708275,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S043,Eastern Cape,Rural,113267.28,11.66,14594,0.123,0.463,0.163,2,-3.74121320246395,0.2641804800837792,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S044,Gauteng,Township,135518.65,11.67,28258,0.248,0.362,0.104,0,-0.9434758040775642,1.428008983364968,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S045,Gauteng,Township,159051.64,8.39,21858,0.078,0.404,0.104,0,-0.9007847452688158,1.1948457642406969,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S046,Western Cape,Township,167042.43,10.59,31700,0.111,0.318,0.089,0,-0.12372751161874965,1.9907613781237872,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S047,Gauteng,Township,146913.18,10.46,18763,0.176,0.342,0.103,0,-1.162079000914138,0.13226457215495735,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S048,Limpopo,Urban,187331.96,7.56,20458,0.326,0.217,0.079,3,1.6880333784415853,-0.6076231765308373,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S049,Gauteng,Suburban,143242.66,9.75,19674,0.252,0.295,0.049,1,0.2810781209271656,-0.13756015721274217,Balanced Family Stores,Balanced assortment with family packs and core categories
+S050,Eastern Cape,Suburban,150587.96,7.88,25911,0.302,0.265,0.074,1,1.2105723326316467,0.38532785426433624,Balanced Family Stores,Balanced assortment with family packs and core categories
+S051,Eastern Cape,Urban,177753.44,8.28,23842,0.453,0.193,0.048,3,2.558308796241171,-0.5103372313223782,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S052,Eastern Cape,Township,135049.07,7.74,20696,0.248,0.519,0.085,0,-0.7396881583843107,1.4572067549298429,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S053,Eastern Cape,Rural,98648.35,11.94,18773,0.165,0.354,0.081,2,-1.9721474243804724,0.09122075825442813,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S054,Limpopo,Urban,147871.07,8.7,19730,0.3,0.188,0.038,3,1.4403843239350302,-0.9450770181670028,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S055,KwaZulu-Natal,Urban,213742.83,9.38,21976,0.504,0.224,0.043,3,2.7223835956652427,-0.46206836254098466,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S056,Western Cape,Township,167416.23,11.15,22369,0.17,0.367,0.062,0,-0.43930329807336244,0.9929742913884924,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S057,Eastern Cape,Rural,103892.66,14.17,8923,0.143,0.327,0.095,2,-3.239210370753357,-1.3958495685423822,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S058,Gauteng,Urban,168152.12,7.64,22145,0.342,0.234,0.059,3,1.7788564990100153,-0.32812022936395036,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S059,Eastern Cape,Suburban,155937.88,8.2,19558,0.345,0.325,0.05,1,1.0472297851277426,-0.08032082362388958,Balanced Family Stores,Balanced assortment with family packs and core categories
+S060,Gauteng,Suburban,161688.65,10.03,16826,0.333,0.267,0.081,1,0.24172623436414198,-0.8502327847873709,Balanced Family Stores,Balanced assortment with family packs and core categories
+S061,Gauteng,Urban,164734.82,6.7,17117,0.403,0.233,0.042,3,2.166604351129627,-1.1410337070114005,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S062,Eastern Cape,Suburban,170856.07,7.37,20834,0.227,0.267,0.071,1,1.085062963284688,-0.08449470176928192,Balanced Family Stores,Balanced assortment with family packs and core categories
+S063,Limpopo,Township,124512.56,10.04,29522,0.151,0.47,0.067,0,-0.8742527343403196,2.5338408575633964,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S064,Gauteng,Suburban,169006.67,10.79,14820,0.252,0.329,0.066,1,-0.3460130700185076,-0.4759861016020273,Balanced Family Stores,Balanced assortment with family packs and core categories
+S065,Gauteng,Suburban,166309.48,8.54,21216,0.291,0.358,0.075,1,0.4889627082214876,0.48400678332365554,Balanced Family Stores,Balanced assortment with family packs and core categories
+S066,Eastern Cape,Suburban,165739.25,8.75,19780,0.274,0.32,0.062,1,0.6344518825963821,0.07219027783251813,Balanced Family Stores,Balanced assortment with family packs and core categories
+S067,Gauteng,Urban,185795.5,10.58,24613,0.377,0.28,0.052,1,1.353025973069495,0.40786769142446955,Balanced Family Stores,Balanced assortment with family packs and core categories
+S068,Gauteng,Rural,59428.13,10.09,7884,0.106,0.361,0.16,2,-3.9439998992101213,-1.6051709854445664,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S069,Eastern Cape,Township,145884.69,10.24,28902,0.069,0.434,0.105,0,-1.3560760031542305,2.3687625715193987,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S070,Eastern Cape,Urban,150428.28,9.64,23015,0.371,0.252,0.105,1,0.4257243109015703,-0.26338822792434197,Balanced Family Stores,Balanced assortment with family packs and core categories
+S071,Western Cape,Urban,183637.33,8.75,20621,0.341,0.262,0.043,3,1.6795465024292489,-0.22823022593650416,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S072,Limpopo,Suburban,161216.63,8.67,22197,0.32,0.352,0.06,1,0.7856353824333977,0.5327801706602071,Balanced Family Stores,Balanced assortment with family packs and core categories
+S073,Limpopo,Suburban,155412.13,8.12,19889,0.323,0.338,0.052,1,0.9164340534048048,0.08970716064882074,Balanced Family Stores,Balanced assortment with family packs and core categories
+S074,Gauteng,Urban,197392.12,9.86,23240,0.531,0.181,0.035,3,2.8553061474078123,-0.6869867983572469,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S075,Limpopo,Suburban,129761.76,10.85,22635,0.297,0.314,0.047,1,0.07831575067172236,0.28769318880404043,Balanced Family Stores,Balanced assortment with family packs and core categories
+S076,Gauteng,Urban,228915.04,8.63,22328,0.451,0.244,0.064,3,2.56939924694974,-0.1605308892847962,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S077,Western Cape,Suburban,146561.93,9.72,25705,0.381,0.38,0.06,1,0.6014857221459652,1.0589798831744957,Balanced Family Stores,Balanced assortment with family packs and core categories
+S078,Eastern Cape,Urban,160207.9,8.37,22167,0.477,0.135,0.091,3,1.9539412671038414,-1.3469535060048927,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S079,Eastern Cape,Suburban,157313.87,8.73,18469,0.201,0.341,0.071,1,-0.024932370904069343,0.11663056445677661,Balanced Family Stores,Balanced assortment with family packs and core categories
+S080,Eastern Cape,Township,116780.7,8.95,24824,0.263,0.404,0.06,0,-0.1478400754678875,1.1782135926401294,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S081,Limpopo,Rural,86313.85,11.12,6066,0.118,0.348,0.131,2,-3.4782414371563406,-1.7863694749176846,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S082,Western Cape,Urban,216979.12,9.63,21193,0.323,0.349,0.061,1,1.1886704202087928,0.6205459911991091,Balanced Family Stores,Balanced assortment with family packs and core categories
+S083,Limpopo,Township,140250.73,10.47,26693,0.173,0.386,0.079,0,-0.6658419213612955,1.5629800048371423,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S084,Limpopo,Urban,179344.93,7.96,19861,0.407,0.207,0.09,3,1.620331889896859,-0.955559781726614,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S085,Western Cape,Rural,50235.45,13.03,14741,0.037,0.343,0.099,2,-3.7854701072964656,-0.5407507814045159,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S086,Western Cape,Rural,68887.32,10.41,9556,0.19,0.407,0.148,2,-3.553253036644512,-1.1334294251836914,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S087,Western Cape,Township,152990.1,9.15,24164,0.204,0.347,0.104,0,-0.3495420982579255,0.8715677191125653,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S088,Western Cape,Suburban,155914.47,8.79,22777,0.327,0.282,0.093,1,0.5935329677871404,0.026943621361587036,Balanced Family Stores,Balanced assortment with family packs and core categories
+S089,Eastern Cape,Rural,73784.05,12.36,13304,0.108,0.376,0.072,2,-2.8966451724473425,-0.4951677853880618,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S090,KwaZulu-Natal,Suburban,175708.46,9.0,19693,0.363,0.265,0.042,3,1.5347274279506011,-0.4043682198020321,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S091,KwaZulu-Natal,Suburban,133537.3,9.87,17798,0.405,0.196,0.104,1,0.2333649955204133,-1.5107942631639522,Balanced Family Stores,Balanced assortment with family packs and core categories
+S092,Western Cape,Urban,184220.35,8.4,20365,0.428,0.218,0.082,3,1.7285234292728247,-0.8039035291465478,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S093,KwaZulu-Natal,Urban,182284.55,8.65,20909,0.396,0.235,0.026,3,2.2631444425325418,-0.45396863075230176,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S094,KwaZulu-Natal,Rural,69777.22,12.54,12375,0.113,0.361,0.12,2,-3.64090177709555,-0.8405206914171294,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S095,Western Cape,Rural,81903.6,10.41,12430,0.081,0.38,0.059,2,-2.236741831561976,-0.5099536989061983,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S096,KwaZulu-Natal,Suburban,177495.65,9.72,21640,0.359,0.383,0.09,1,0.2507248543331899,0.6348439747636531,Balanced Family Stores,Balanced assortment with family packs and core categories
+S097,Limpopo,Township,106864.26,8.96,23813,0.181,0.451,0.075,0,-1.050860679733461,1.4466162039857613,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S098,Gauteng,Township,143361.8,9.59,23859,0.11,0.365,0.063,0,-0.45143158280802287,1.1648728987493167,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S099,Gauteng,Suburban,143410.15,10.36,18626,0.458,0.325,0.074,1,0.30331002341770197,-0.4791319662783653,Balanced Family Stores,Balanced assortment with family packs and core categories
+S100,Western Cape,Rural,77124.63,12.48,10733,0.125,0.488,0.107,2,-3.9700644926860833,-0.14180281495381375,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S101,Eastern Cape,Rural,107239.1,10.52,11923,0.191,0.329,0.164,2,-2.8263837492806965,-1.2171801569748044,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S102,Western Cape,Suburban,172031.78,8.58,22581,0.358,0.331,0.039,1,1.496663493756783,0.45330088807099483,Balanced Family Stores,Balanced assortment with family packs and core categories
+S103,Eastern Cape,Suburban,147638.67,8.93,20813,0.337,0.309,0.043,1,0.9535841010486662,-0.016594368238153342,Balanced Family Stores,Balanced assortment with family packs and core categories
+S104,Gauteng,Urban,187603.96,9.11,23679,0.476,0.262,0.069,3,1.9227877491153027,-0.07201979721999552,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S105,Western Cape,Urban,178596.69,6.84,23288,0.415,0.234,0.034,3,2.811088847991449,-0.2225165869445938,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S106,Limpopo,Rural,73784.15,12.97,11912,0.147,0.361,0.111,2,-3.4866971829158406,-0.9260465995339402,Low-Traffic Rural Stores,"Focus on essential products, reduce long-tail assortment"
+S107,KwaZulu-Natal,Suburban,175950.82,8.63,21240,0.272,0.278,0.064,1,1.0360096346925962,0.021611006534290184,Balanced Family Stores,Balanced assortment with family packs and core categories
+S108,Eastern Cape,Urban,184442.68,8.02,25767,0.337,0.211,0.051,3,2.2892457064286025,0.11242748209946846,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S109,KwaZulu-Natal,Urban,208939.56,8.7,25095,0.296,0.233,0.078,3,1.752337292256559,0.31499453574450875,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S110,KwaZulu-Natal,Suburban,161398.83,10.37,19706,0.385,0.415,0.063,1,0.08269049324682812,0.5337990632634234,Balanced Family Stores,Balanced assortment with family packs and core categories
+S111,Western Cape,Urban,171089.95,9.95,26738,0.363,0.199,0.054,3,1.7464014471697404,0.08140938693031897,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S112,KwaZulu-Natal,Urban,153110.99,7.58,18987,0.346,0.218,0.065,3,1.4229549968645336,-0.9631266902225187,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S113,Limpopo,Suburban,186358.51,8.1,23460,0.287,0.298,0.083,1,1.1393424984815963,0.44605989480224095,Balanced Family Stores,Balanced assortment with family packs and core categories
+S114,KwaZulu-Natal,Suburban,140913.73,9.62,21416,0.33,0.314,0.119,1,-0.40476455453734306,-0.041898645077102406,Balanced Family Stores,Balanced assortment with family packs and core categories
+S115,Western Cape,Suburban,149158.42,8.62,19442,0.267,0.268,0.094,1,0.19701760038869787,-0.45981920462689035,Balanced Family Stores,Balanced assortment with family packs and core categories
+S116,Limpopo,Urban,208410.08,7.93,19502,0.433,0.192,0.073,3,2.3801269912560676,-1.0017372009561603,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S117,Gauteng,Suburban,163449.69,7.53,24868,0.408,0.269,0.062,3,1.941108467487193,0.1496698051075584,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S118,KwaZulu-Natal,Urban,185717.31,8.83,23975,0.541,0.211,0.044,3,2.80578880846508,-0.4740578036381345,High-Value Premium Stores,"Increase premium assortment, imported products, convenience ranges"
+S119,Western Cape,Township,115172.25,9.62,25884,0.27,0.389,0.094,0,-0.678068851354741,1.1484337315415392,Promotion-Sensitive Stores,"Prioritize value packs, promotional lines, bulk staples"
+S120,Gauteng,Suburban,159720.81,10.51,27317,0.268,0.276,0.091,1,0.2736741581200977,0.7670578563123074,Balanced Family Stores,Balanced assortment with family packs and core categories
